@@ -1,0 +1,355 @@
+/* --------------------------------------------------
+   GLOBAL STYLES
+-------------------------------------------------- */
+html {
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  position: relative;
+  overflow-x: hidden;
+  font-family: "Roboto Slab", sans-serif;
+  color: #212529;
+}
+
+p {
+  line-height: 1.75;
+}
+
+/* General spacing for sections */
+.page-section {
+  padding: 6rem 0;
+}
+
+.page-section h2.section-heading {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.page-section h3.section-subheading {
+  text-align: center;
+  font-size: 1rem;
+  font-style: italic;
+  padding: 2.5rem;
+  margin-bottom: 4rem;
+  font-family: "Roboto Slab", serif;
+}
+
+/* --------------------------------------------------
+   BUTTONS
+-------------------------------------------------- */
+.btn-xl {
+  padding: 1.25rem 2.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+}
+
+.btn-social {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --------------------------------------------------
+   NAVBAR
+-------------------------------------------------- */
+#mainNav {
+  padding: 1rem 0;
+  background-color: #b751e6;
+}
+
+#mainNav .navbar-brand {
+  color: #0d0d0c;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+#mainNav .navbar-brand img {
+  height: 3rem;
+  filter: invert(100%);
+}
+
+#mainNav .nav-link {
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 0.06em;
+}
+
+#mainNav .nav-link:hover,
+#mainNav .nav-link.active {
+  color: #ffc800;
+}
+
+#mainNav.navbar-shrink {
+  background-color: #b751e6;
+  padding: 1rem 0;
+}
+
+/* --------------------------------------------------
+   HEADER (MASTHEAD)
+-------------------------------------------------- */
+header.masthead {
+  padding-top: 10.5rem;
+  padding-bottom: 6rem;
+  text-align: center;
+  background-image: url("img/Header.jpg");
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat;
+  color: #212529;
+}
+
+header.masthead .masthead-subheading {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 25px;
+  font-family: "Roboto Slab", serif;
+}
+
+header.masthead .masthead-heading {
+  font-size: 3.25rem;
+  font-weight: 700;
+  line-height: 3.25rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Responsive mobile */
+@media (min-width: 768px) {
+  header.masthead {
+    padding-top: 17rem;
+    padding-bottom: 12.5rem;
+  }
+  header.masthead .masthead-subheading {
+    font-size: 2.25rem;
+    margin-bottom: 2rem;
+  }
+  header.masthead .masthead-heading {
+    font-size: 4.5rem;
+    line-height: 4.5rem;
+    margin-bottom: 4rem;
+  }
+}
+
+/* --------------------------------------------------
+   PORTFOLIO GRID (T-SHIRT + VASES)
+-------------------------------------------------- */
+.portfolio-item {
+  max-width: 26rem;
+  margin: 0 auto;
+}
+
+.portfolio-link {
+  position: relative;
+  display: block;
+}
+
+.portfolio-hover {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(110, 80, 60, 0.9);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.portfolio-link:hover .portfolio-hover {
+  opacity: 1;
+}
+
+.portfolio-hover-content {
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.portfolio-caption {
+  background-color: #ea8bea;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.portfolio-caption-heading {
+  font-size: 1.5rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.portfolio-caption-subheading {
+  font-style: italic;
+  font-family: "Roboto Slab", serif;
+}
+
+
+/* --------------------------------------------------
+   MODALS (PRODUCT POPUPS)
+-------------------------------------------------- */
+.portfolio-modal .modal-dialog {
+  margin: 1rem;
+  max-width: 100vw;
+}
+
+.portfolio-modal .modal-content  {
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.portfolio-modal .modal-content h2 {
+  font-size: 3rem;
+}
+
+.portfolio-modal p.item-intro {
+  font-style: italic;
+  margin-bottom: 2rem;
+  font-family: "Roboto Slab", serif;
+}
+
+.portfolio-modal .close-modal {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+.portfolio-modal .close-modal:hover {
+  opacity: 0.3;
+}
+
+/* --------------------------------------------------
+   CAROUSEL (Bootstrap 5)
+-------------------------------------------------- */
+
+.carousel {
+  position: relative;
+}
+
+.carousel-inner {
+  overflow: hidden;
+}
+
+.carousel-item {
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 0.5;
+  transition: opacity 0.2s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  opacity: 0.9;
+}
+
+
+/* -------------------------------------------------
+    XMAS POPUP
+------------------------------------------------- */
+
+#xmasilicone.modal.show {
+    backdrop-filter: blur(6px);
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.popup-small {
+    max-width: 650px !important;
+}
+
+#xmasilicone .modal-dialog {
+    margin: auto !important;
+}
+
+#xmasilicone .modal-content {
+    border-radius: 18px;
+    padding: 2rem !important;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(4px);
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+  .popup-small {
+    max-width: 90% !important;
+  }
+  #xmasilicone .modal-content {
+    padding: 1.5rem !important;
+  }
+}
+
+.popup-home-link {
+    color: #b751e6;             
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.popup-home-link:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+/* --------------------------------------------------
+   CONTACT SECTION
+-------------------------------------------------- */
+section#contact {
+  background-color: #b751e6;
+  color: #fff;
+  text-align: center;
+}
+
+section#contact .section-heading {
+  color: #fff;
+}
+
+/* -----------------------------------------
+   NEWSLETTER MODAL
+----------------------------------------- */
+#newsletter .modal-dialog {
+    margin: auto !important;
+}
+
+#newsletter .modal-content {
+    border-radius: 15px;
+    padding: 2rem !important;
+    max-height: 85vh;
+    overflow-y: auto;
+    backdrop-filter: blur(6px);
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+#newsletter.modal.show {
+    backdrop-filter: blur(6px);
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+    #newsletter .modal-content {
+        padding: 1.5rem !important;
+    }
+}
+
+/* --------------------------------------------------
+   FOOTER
+-------------------------------------------------- */
+.footer {
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 1.5rem 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+
